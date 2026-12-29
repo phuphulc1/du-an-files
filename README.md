@@ -7,6 +7,7 @@ Muốn tải thì dùng trang web đó, không cần tải kho này.
 
 | Dự án | Số con | Số file | ZIP | Cập nhật | Bản kê |
 |---|---:|---:|---:|---|---|
+| Build An Army | 140 | 882 | 170,1 MB | 29/12/2026 | [m/build-an-army.json](m/build-an-army.json) |
 | Chop Tree | 70 | 382 | 46,5 MB | 24/12/2026 | [m/chop-tree.json](m/chop-tree.json) |
 | Throw Space | 80 | 411 | 111,2 MB | 24/12/2026 | [m/throw-space.json](m/throw-space.json) |
 | Age Tower | 14 | 56 | 26,2 MB | 18/12/2026 | [m/age-tower.json](m/age-tower.json) |
@@ -28,7 +29,7 @@ Muốn tải thì dùng trang web đó, không cần tải kho này.
 
 ## Cấu trúc
 
-- `f/<2 ký tự đầu>/<md5>`: nội dung 2516 file. File giống hệt nhau chỉ lưu 1 lần, đã nén sẵn nếu nén có lợi.
+- `f/<2 ký tự đầu>/<md5>`: nội dung 3398 file. File giống hệt nhau chỉ lưu 1 lần, đã nén sẵn nếu nén có lợi.
 - `m/<dự án>.json`: bản kê của từng dự án.
   - `f`: `[đường dẫn trên Drive, md5, đã nén?, số byte gốc, số byte lưu, crc32]`
   - `u`: từng con, gồm tên thư mục, avatar và danh sách file
